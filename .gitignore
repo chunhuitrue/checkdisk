@@ -7,6 +7,7 @@ target/
 **/*.rs.bk
 
 
+.dev
 .DS_Store
 .trae/
 docs/DESIGN.html
